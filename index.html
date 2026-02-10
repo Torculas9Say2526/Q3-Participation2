@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice 2</title>
+</head>
+<body>
+    <h1 id="welcome_sign">Visitor Loading...</h1>
+    <p id="status">Status: unknown</p>
+
+    <script>
+        // Declare variables
+        let Firstname = "Frances";
+        let Lastname = "Torculas";
+        let Fullname = Firstname + " " + Lastname;
+
+        // pop-up greeting 
+        window.alert("Welcome " + Firstname); 
+
+        // change heading
+        document.getElementById("welcome_sign").innerHTML = "Welcome " + Fullname;
+
+        // change status
+        document.getElementById("status").innerHTML = "Status: ONLINE";
+    </script>
+</body>
+</html>
